@@ -80,7 +80,7 @@
   }
 
   .intro-facts {
-    grid-template-columns: 1fr;
+    grid-auto-flow: row;
   }
 
   .intro-facts > div {

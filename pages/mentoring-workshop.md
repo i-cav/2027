@@ -15,7 +15,17 @@ sponsorship_roles:
 ---
 
 {% assign workshop = site.data.program.events | where: 'id', 'vmw' | first %}
-<p class="lead-copy">{% include program-date.html event=workshop %}</p>
+
+<dl class="intro-facts" aria-label="Mentoring Workshop details">
+  <div>
+    <dt><i class="fa-solid fa-calendar-days" aria-hidden="true"></i> Workshop Date</dt>
+    <dd>{% include program-date.html event=workshop format="%A, %B %-d, %Y" %}</dd>
+  </div>
+  <div>
+    <dt><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Venue</dt>
+    <dd><a href="{{ '/venue/' | relative_url }}">{{ site.data.conference.venue.name }}</a>, <a href="{{ '/amsterdam/' | relative_url }}">{{ site.data.conference.venue.city }}</a></dd>
+  </div>
+</dl>
 
 <p>{{ workshop.description | escape }}</p>
 
