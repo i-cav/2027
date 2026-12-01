@@ -100,6 +100,8 @@ Please make sure that the person you nominate is aware of the nomination, has th
 The same person cannot be nominated by two artifact submissions of the same round.
 The nominee does not need to be a paper author and might already be a member of the artifact evaluation committee (AEC).
 
+If you are not able to nominate a distinct reviewer, e.g., due to multiple submissions of a single author, please contact the AEC chairs.
+
 ## Use of LLMs
 
 Upon submission, artifact authors are asked whether they consent to reviewers using a large language model (LLM) for the *smoke test*, i.e., for the purpose of "making the artifact work".
