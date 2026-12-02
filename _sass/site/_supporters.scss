@@ -48,20 +48,10 @@
 }
 
 .supporter-link__image {
-  width: 12rem;
-  height: auto;
-  max-width: 100%;
-  max-height: 6rem;
+  width: 100%;
+  max-width: 12rem;
+  height: 5rem;
   object-fit: contain;
-}
-
-/* Balance compact marks and long wordmarks within the same logo space. */
-.supporter-link__image--aws {
-  width: 8.5rem;
-}
-
-.supporter-link__image--cpec {
-  width: 15rem;
 }
 
 .supporter-link__description {
@@ -71,17 +61,27 @@
   font-weight: 400;
 }
 
+$compact-logo-width: 6.25rem;
+$compact-logo-gap: 1rem;
+$compact-row-width: 5 * $compact-logo-width + 4 * $compact-logo-gap;
+
 .home-supporters {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 1.25fr);
-  gap: var(--space-7);
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-7) var(--space-4);
   margin-top: var(--space-9);
   padding: var(--space-6) 0;
   border-top: var(--border-strong);
 }
 
 .home-supporters > section {
+  container-type: inline-size;
+  flex: 0 1 13rem;
   min-width: 0;
+}
+
+.home-supporters > section:first-child {
+  flex: 1 1 $compact-row-width;
 }
 
 .home-supporters h2 {
@@ -90,31 +90,33 @@
 }
 
 .supporter-grid--compact {
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 7rem), 1fr));
-  gap: var(--space-4);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-2) $compact-logo-gap;
+  max-width: 3 * $compact-logo-width + 2 * $compact-logo-gap;
+  margin-inline: auto;
+}
+
+.supporter-grid--compact .supporter-grid__item {
+  flex: 0 1 min(#{$compact-logo-width}, calc((100% - #{2 * $compact-logo-gap}) / 3));
+}
+
+.supporter-grid--compact .supporter-grid__item:only-child {
+  flex-basis: 9.5rem;
 }
 
 .supporter-grid--compact .supporter-link__logo {
-  height: 6rem;
+  height: 4.75rem;
   margin-bottom: 0;
 }
 
-@media (max-width: 800px) {
-  .home-supporters {
-    grid-template-columns: 1fr;
-  }
+.supporter-grid--compact .supporter-link__image {
+  height: 4.25rem;
+}
 
+@container (min-width: #{$compact-row-width}) {
   .supporter-grid--compact {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-
-  .supporter-grid--compact .supporter-grid__item {
-    flex: 0 1 9rem;
-  }
-
-  .supporter-grid--compact .supporter-grid__item:only-child {
-    flex-basis: 15rem;
+    max-width: none;
   }
 }
