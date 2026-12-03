@@ -14,12 +14,12 @@ sponsors:
     image: /assets/img/supporters/nvidia.svg
     width: 1223
     height: 947
-  - name: TNO
-    description: Netherlands Organisation for Applied Scientific Research
-    url: https://www.tno.nl/en/about-tno/
-    image: /assets/img/supporters/tno.svg
-    width: 1175
-    height: 400
+  - name: TNO-ESI
+    description: Applied research center for systems design and engineering
+    url: https://esi.tno.nl/
+    image: /assets/img/supporters/tno-esi.svg
+    width: 282
+    height: 109
   - name: VERSEN
     description: Dutch National Association for Software Engineering
     url: https://www.versen.nl/
