@@ -67,13 +67,19 @@ roles:
         affiliation: Radboud University
         photo: /assets/img/organizers/sebastian-junges.jpg
         photo_source: https://sjunges.github.io/images/profile.jpg
-  - title: Industry Day Chair
+  - title: Industry Day Chairs
     people:
       - name: Mariëlle Stoelinga
         url: https://research.utwente.nl/en/persons/mari%C3%ABlle-ia-stoelinga/
         affiliation: University of Twente
         photo: /assets/img/organizers/marielle-stoelinga.jpg
         photo_source: https://utwente.becdn.net/.wh/ea/uc/i1635b77a01031900f101c3db7303c0c6ee3c6a9055570c016340014001804100000000/miastoelinga.jpg
+      - name: Petra van den Bos
+        url: https://petravdbos.nl/
+        affiliation: University of Twente
+        email: p.vandenbos@utwente.nl
+        photo: /assets/img/organizers/petra-van-den-bos.jpg
+        photo_source: https://petravdbos.nl/PetravandenBos.jpg
   - title: Fundraising Chairs
     people:
       - name: Mariëlle Stoelinga
