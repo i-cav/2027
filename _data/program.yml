@@ -73,6 +73,10 @@ events:
       - Anand Balakrishnan
       - Bettina Könighofer
       - Doron Peled
+    url: https://synt2027.github.io/
+    description: >-
+      The Workshop on Synthesis (SYNT) aims to bring together researchers interested in the broad area of synthesis of computing systems.
+      It fosters the development of frontier techniques in automating the development of engineered systems where computation plays an important role, and is inclusive in its interpretation of the term “synthesis”.
 
   - id: acv
     kind: workshop
