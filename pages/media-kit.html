@@ -1,0 +1,49 @@
+---
+layout: page
+title: Media Kit
+permalink: /media-kit/
+topic: organization
+share-description: Download CAV 2027 conference logos and photos of the venue and Amsterdam.
+logos:
+  - name: Black tiles, mint arrows
+    file: cav-2027-logo-black
+    print: true
+  - name: Black tiles, white arrows
+    file: cav-2027-logo-black-white-arrows
+    dark_preview: true
+    print: true
+  - name: White tiles, mint arrows
+    file: cav-2027-logo-white
+    dark_preview: true
+    print: true
+  - name: No tiles, mint arrows
+    file: cav-2027-logo
+---
+
+<h2 id="logos">Conference logos</h2>
+<p>Choose SVG for artwork that scales to any size, or PNG (2,048 pixels wide) for slides and web posts.</p>
+
+<div class="row row-cols-2 row-cols-lg-4 g-3">
+  {% for logo in page.logos %}
+  {% assign asset = '/assets/img/' | append: logo.file | relative_url %}
+  <figure class="col mb-0">
+    <div class="text-center rounded py-2 {% if logo.dark_preview %}bg-secondary{% else %}bg-light{% endif %}">
+      <img src="{{ asset }}.svg" width="128" height="127" class="img-fluid" alt="">
+    </div>
+    <figcaption class="small mt-2">
+      <strong>{{ logo.name }}</strong>
+      <div class="d-flex flex-wrap gap-2">
+        <a href="{{ asset }}.svg" download aria-label="{{ logo.name }} (SVG)">SVG</a>
+        <a href="{{ asset }}.png" download aria-label="{{ logo.name }} (PNG)">PNG</a>
+        {% if logo.print %}<a href="{{ asset }}-print.pdf" download aria-label="{{ logo.name }} (print PDF)">Print PDF</a>{% endif %}
+      </div>
+    </figcaption>
+  </figure>
+  {% endfor %}
+</div>
+
+<h2 id="photos">Photos</h2>
+<ul>
+  <li><a href="{{ site.data.conference.venue.image | relative_url }}" download>KIT conference venue (JPG)</a> &middot; {{ site.data.conference.venue.image_credit }} via <a href="{{ site.data.conference.venue.image_source }}">Wikimedia Commons</a></li>
+  <li><a href="{{ '/assets/img/hero/amsterdam-westerkerk.jpg' | relative_url }}" download>Westerkerk and canal, Amsterdam (JPG)</a> &middot; neshom (CC0) via <a href="https://commons.wikimedia.org/wiki/File:Amsterdam_Westerkerk_canal_view.jpg">Wikimedia Commons</a></li>
+</ul>
