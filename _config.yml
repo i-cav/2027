@@ -11,11 +11,13 @@ github:
 navbar-links:
   Authors:
     - Call for Papers: "/cfp/"
+    - Submission Instructions: "/submission-instructions/"
     - Call for Workshops: "/cfw/"
     - Artifact Evaluation: "/artifacts/"
   Program:
     - Overview: "/program/"
     - Keynotes: "/keynotes/"
+    - Workshops: "/program/#workshops-heading"
     - Mentoring Workshop: "/mentoring-workshop/"
     - Accepted Papers: "/accepted/"
     - Proceedings: "/proceedings/"

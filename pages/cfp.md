@@ -76,11 +76,12 @@ cover-img: "/assets/img/hero/amsterdam-westerkerk.jpg"
 
 Note that the artifact registration for tool papers has changed with respect to CAV 2026.
 
-See [Artifact Evaluation]({{ '/artifacts/' | relative_url }}) for artifact registration and submission deadlines.
+See the [artifact evaluation dates]({{ '/artifacts/' | relative_url }}#important-dates) for artifact registration and submission deadlines.
 
 ## Submission Site
 
-Papers will be submitted via HotCRP. The submission link will be added here once available.
+Submit your paper through [CAV 2027 HotCRP](https://cav2027.hotcrp.com/).
+See the [Submission Instructions]({{ '/submission-instructions/' | relative_url }}) for the requirements for all paper categories.
 
 ## Scope
 
@@ -119,9 +120,10 @@ Paper submissions to CAV fall into one of the following three categories (see mo
 3. Application/Industrial Experience/Case Study Papers
    (10 pages max, need not be anonymized)
 
-Papers can include a clearly marked appendix, however, the reviewers are not obliged to read the contents of these appendices. All page limits do not include references and appendices.
+Papers can include a clearly marked appendix, which reviewers are not obliged to read.
+The [submission page limits]({{ '/submission-instructions/' | relative_url }}#page-limits) exclude references, appendices, the data-availability statement, and the AI declaration.
 
-Requirements on the artifact evaluation for these categories is described below.
+See the [artifact requirements](#artifacts) for each paper category.
 
 Papers in all categories must be submitted by **January 20, 2027** AoE, and should be in [LNCS format](https://link.springer.com/series/558/information-for-authors-and-editors). Note [Springer's guidelines regarding AI Authorship](https://www.springer.com/gp/editorial-policies/artificial-intelligence--ai-/25428500). Simultaneous submission to other conferences with proceedings or submission of material that has already been published elsewhere is not allowed.
 
@@ -165,7 +167,7 @@ Regular papers should contain original research and sufficient detail to assess 
 
 Regular papers are subject to a double-blind review process, which means that author names and affiliations must be omitted from the submission. Additionally, if a submission refers to prior work done by the authors, the reference should be made in the third person. These are firm submission requirements, and any submission that does not conform to these requirements will be rejected without review.
 
-Authors may put their submission on arXiv, but we strongly encourage authors not to put the work on arXiv around (within 1 week) or shortly after (within 1 month) the submission deadline, as potential reviewers may be subscribed to receive updates on recently posted papers.
+See the [double-blind submission policy]({{ '/submission-instructions/' | relative_url }}#double-blind-submissions) for guidance on sharing drafts, including on arXiv.
 
 ## Tool Papers
 
@@ -195,9 +197,10 @@ For questions please contact the PC chairs by sending an e-mail to: [Cav2027@lis
 
 {% include organizer-grid.html roles=pc_chairs featured_title="PC Chairs" heading_level=3 %}
 
-<nav class="page-related-links" aria-label="Related calls">
+<nav class="page-related-links" aria-label="Related author pages">
   <span class="page-related-links__label">See also:</span>
   <ul class="page-related-links__list" role="list">
+    <li class="page-related-links__item"><a href="{{ '/submission-instructions/' | relative_url }}">Submission Instructions</a></li>
     <li class="page-related-links__item"><a href="{{ '/cfw/' | relative_url }}">Call for Workshops</a></li>
     <li class="page-related-links__item"><a href="{{ '/artifacts/' | relative_url }}">Artifact Evaluation</a></li>
   </ul>

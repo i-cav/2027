@@ -24,17 +24,21 @@ cover-img: "/assets/img/kit-royal-tropical-institute.jpg"
   <p>All deadlines are AoE (Anywhere on Earth).</p>
 
   <div class="important-dates__list">
-    <a class="important-dates__item topic-authors" href="{{ '/cfp/' | relative_url }}">
+    <a class="important-dates__item topic-authors" href="{{ '/cfp/' | relative_url }}#important-dates">
       <span class="important-dates__label">Submission deadline</span>
       <span class="important-dates__value">
         <span class="important-dates__date">Wednesday, 20 January 2027</span>
       </span>
     </a>
-    <a class="important-dates__item topic-authors" href="{{ '/cfp/' | relative_url }}">
+    <a class="important-dates__item topic-authors" href="{{ '/cfp/' | relative_url }}#important-dates">
+      <span class="important-dates__label">Early rejection notification</span>
+      <time class="important-dates__value" datetime="2027-03-04">Thursday, 4 March 2027</time>
+    </a>
+    <a class="important-dates__item topic-authors" href="{{ '/cfp/' | relative_url }}#important-dates">
       <span class="important-dates__label">Response period</span>
       <span class="important-dates__value">Monday, 5 April 2027 &ndash; Thursday, 8 April 2027</span>
     </a>
-    <a class="important-dates__item topic-authors" href="{{ '/cfp/' | relative_url }}">
+    <a class="important-dates__item topic-authors" href="{{ '/cfp/' | relative_url }}#important-dates">
       <span class="important-dates__label">Notification</span>
       <span class="important-dates__value">Friday, 23 April 2027</span>
     </a>
@@ -53,6 +57,7 @@ cover-img: "/assets/img/kit-royal-tropical-institute.jpg"
       <h3 id="quick-links-authors">Authors</h3>
       <div class="quick-link-directory__links">
         <a class="quick-link-directory__link" href="{{ '/cfp/' | relative_url }}">Call for Papers</a>
+        <a class="quick-link-directory__link" href="{{ '/submission-instructions/' | relative_url }}">Submission Instructions</a>
         <a class="quick-link-directory__link" href="{{ '/cfw/' | relative_url }}">Call for Workshops</a>
         <a class="quick-link-directory__link" href="{{ '/artifacts/' | relative_url }}">Artifact Evaluation</a>
       </div>
@@ -63,6 +68,7 @@ cover-img: "/assets/img/kit-royal-tropical-institute.jpg"
       <div class="quick-link-directory__links">
         <a class="quick-link-directory__link" href="{{ '/program/' | relative_url }}">Program Overview</a>
         <a class="quick-link-directory__link" href="{{ '/keynotes/' | relative_url }}">Keynotes</a>
+        <a class="quick-link-directory__link" href="{{ '/program/' | relative_url }}#workshops-heading">Workshops</a>
         <a class="quick-link-directory__link" href="{{ '/mentoring-workshop/' | relative_url }}">Mentoring Workshop</a>
       </div>
     </nav>
